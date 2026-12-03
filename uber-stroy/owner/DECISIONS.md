@@ -138,3 +138,20 @@ The 27-item list is a normalized working taxonomy built from project records and
 **Execution gates:** verify roster and date-specific availability; task and duration; site access, induction, HSE/PPE and legal engagement; named accepting person and payer; evidence of work completion; payment timing and worker settlement; actual contribution after all costs.
 
 **Governance:** preserve Nizhny Novgorod focus. Do not assume the known project's general contractor is the buyer or payer for this specific crew arrangement without confirmation. Do not commit more workers until first-shift quality, payment and repeat demand are demonstrated.
+
+
+## 2026-12-03 — Scale from Neimark only through verified operating capacity
+
+**Decision:** treat Neimark as the anchor operating account and convert the reported request for up to 20 people into a written schedule, confirmed roster and payment/acceptance terms before promising headcount. The reported split (roughly half formally employable and 6–7 able to attend) must be clarified at the 2026-12-04 meeting; do not interpret these numbers as interchangeable or as guaranteed supply.
+
+**Operating rule:** maintain a date-specific worker roster. A person counts as confirmed capacity only after identity/contact, trade/operation, rate, availability for the actual dates, site access and required qualification/HSE conditions are checked. Maintain a backup/replacement plan proportionate to the actual order.
+
+**Pipeline rule:** qualify Max Golovachev's 5–7 object leads against buyer access, payer, scope, dates, trade/headcount, payment terms, safety/access, legal model and contribution margin. Select the top 2–3; do not spread the team across every lead.
+
+**Partner rule:** Alexander Tera is a promising potential collaborator based on the quality of his questions and engagement. First define a specific contribution, responsibilities and measurable result on a pilot; do not infer equity, investment, exclusivity or a formal partnership.
+
+**Specialist-work rule:** treat welding / railing and staircase restoration as a separately estimated work package. No quote or commitment until drawings/measurements, materials, labour hours, tools, site access, HSE, acceptance, warranty and contracting responsibility are clear.
+
+**Automation priority:** build one operational loop first — worker registry → confirmed availability → shift assignment → attendance/timecard → client acceptance → supplier payout/customer collection → contribution report. Keep worker personal data access-restricted and obtain the appropriate notice/consent and lawful basis. Use AI/Codex to build and test this loop; automation must not make unapproved staffing or payment commitments.
+
+**Scale gate:** expand only when actual attendance, accepted shifts, collected cash, worker settlement and positive contribution margin are visible in the ledger.

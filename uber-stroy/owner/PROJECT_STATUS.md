@@ -1,9 +1,9 @@
 # UBER STROY — PROJECT STATUS
 
-**As of:** 2026-11-20  
+**As of:** 2026-12-03  
 **Current ICP slice:** owner / general contractor  
 **Website status:** public landing exists; **not production-ready**.
-**Commercial status:** first operating MVP pilot agreed; four general labourers are scheduled to start on 2026-11-21 at the Neimark construction site. Execution, acceptance, collection and repeatability remain unverified.
+**Commercial status:** active Neimark operation reported for approximately two weeks with 3–5 additional workers alongside Maxim; expansion to up to 20 is under discussion, with exact headcount and execution terms to be clarified on 2026-12-04. Actual collections, full unit economics and repeatability require reconciliation.
 
 ## Confirmed state
 
@@ -176,3 +176,16 @@ No order, buyer need, crew availability, price, contract or payment is confirmed
 6. Confirm the amount and timing of the incoming payment; then document 3,200 RUB paid to each worker.
 7. Calculate actual gross and net contribution after taxes, logistics, payment costs and other expenses.
 8. Before expanding, obtain an explicit repeat schedule for the week of 2026-11-23. Scale toward 10 only after quality and unit economics are demonstrated.
+
+
+## 2026-12-03 — Active field operation and expansion pipeline
+
+- **Neimark operating update:** Maxim reports that approximately 3–5 additional workers have been working on the Neimark site over roughly two weeks, with Maxim also working alongside the crew. This is a reported operating period; exact daily attendance, accepted shifts, customer collections, worker payouts and direct costs still require reconciliation from timecards and payment records.
+- **Potential expansion:** the customer has discussed increasing the requirement to up to 20 people. Maxim reports that roughly half may be formally employed and that around 6–7 may be able to attend the site. These figures are not yet reconciled and may refer to different stages or groups. A meeting is planned for 2026-12-04. Treat this as a qualified expansion opportunity, not a signed order, guaranteed demand or confirmed roster.
+- **Partner channel:** Alexander Tera is exploring the operating model through detailed questions about available trades, rates, headcount and unit economics. Treat as a potential partner/collaborator, not as a formal partner, shareholder or investor; roles and economics are not agreed.
+- **New object pipeline:** Max Golovachev has shared approximately 5–7 possible construction objects. All remain unqualified until the buyer, payer, contractor, work package, headcount, dates, rates, site access, HSE, acceptance and payment terms are verified. Prioritise the top 2–3 rather than pursuing all in parallel.
+- **Specialist work:** a possible railing welding / staircase restoration package is being inspected on 2026-12-03. It is not priced or contracted; scope, measurements, materials, safety, acceptance, warranty and legal contracting remain open.
+- **Historical Neimark unit rates:** previously reported 3,700 RUB incoming and 3,200 RUB worker payout (500 RUB gross spread per worker-shift). Reconfirm December rates and actual accepted/billable shifts before forecasting. This spread is not net profit and does not automatically apply to new sites or specialist work.
+- **Current CEO bottleneck:** reliable control of roster, attendance, timecards, acceptance, worker payout, customer collection and contribution margin. Build operational control before widening sourcing automation or claiming marketplace scale.
+- **Automation direction:** prioritise a controlled worker registry, date-specific availability, shift roster/timecard, attendance/replacements, then customer acceptance and finance reconciliation. The worker directory and personal phone numbers must be access-restricted with appropriate notice/consent and retention controls.
+- **Evidence discipline:** demand statements, estimated capacity and warm object leads are not orders or guaranteed workforce. No mobilisation without a named buyer/payer, precise scope, confirmed people, lawful contracting, site access/HSE, acceptance terms and positive contribution.

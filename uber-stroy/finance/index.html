@@ -2,10 +2,15 @@
 <style>
 *{box-sizing:border-box}body{margin:0;color:#f1f5f9;background:radial-gradient(ellipse at 30% 0,#172640,transparent 55%),#0f1419;font:14px/1.5 system-ui;font-variant-numeric:tabular-nums;color-scheme:dark}main{max-width:1550px;margin:auto;padding:24px 3%}header,nav,.line,.row,.tool{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{padding-bottom:18px;border-bottom:1px solid #293852}h1{font-size:clamp(23px,3vw,34px);letter-spacing:-1px;margin:12px 0 2px}h2{font-size:17px;margin:0 0 12px}b{font-weight:620}.brand{display:flex;gap:12px;align-items:center;font-size:21px;font-weight:720;letter-spacing:-.7px}small,.sub,footer{color:#9eafc7;font-size:12px}button,input,select{font:inherit;color:inherit;background:#152034;border:1px solid #314665;border-radius:7px;padding:7px 12px;cursor:pointer}button:hover,button.active{background:#203e6b;border-color:#60a5fa}button:disabled{opacity:.45}nav{margin:15px 0 20px}article,aside,details{background:linear-gradient(130deg,#1b2639,#131b29);border:1px solid #263d5a;box-shadow:0 8px 26px #05091426;border-radius:12px;padding:18px;min-width:0}aside{background:#131d2b;padding:0;align-self:start}details{margin-top:14px}aside details{background:none;border:none;box-shadow:none;border-radius:0;margin:0;border-bottom:1px solid #263d5a}summary{cursor:pointer;font-weight:600;color:#cbd5e1}aside summary{color:#60a5fa}summary::marker{color:#60a5fa}label{color:#cbd5e1;font-size:13px}.ctl{margin-top:15px}.ctl input[type=number]{width:99px;text-align:right;font-size:13px;padding:4px 5px;color:#f1f5f9;background:#0f1725;cursor:text;appearance:textfield}.ctl input::-webkit-inner-spin-button{appearance:none}input[type=range]{width:100%;margin:7px 0 0;accent-color:#60a5fa;cursor:ew-resize;height:14px}#panel{display:grid;grid-template-columns:322px minmax(0,1fr);gap:18px}.metrics,.half{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.metrics{grid-template-columns:repeat(4,minmax(0,1fr))}.metrics article{padding:14px}.val{font-size:clamp(20px,1.9vw,31px);letter-spacing:-.8px;font-weight:660;margin:5px 0;white-space:nowrap}.good{color:#34d399}.bad{color:#f87171}.blue,a{color:#60a5fa}.warn{color:#fbbf24}#alert{padding:12px 16px;background:#1e293b88;border-left:3px solid;margin:14px 0;border-radius:4px}.half{margin-top:14px}.row{font-size:13px;padding:6px 0;border-bottom:1px solid #273952;color:#cbd5e1}.row b{color:#f1f5f9}.row:last-child{border:0}.tag{color:#60a5fa;background:#3b82f61a;padding:5px 9px;border-radius:6px;font-size:12px}.legend{font-size:12px;display:flex;gap:15px;flex-wrap:wrap}.wide{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:12px}td,th{text-align:right;padding:8px;border-bottom:1px solid #273952}th{color:#94bdf7}td:first-child,th:first-child{text-align:left}tr.sel{background:#3b82f622}tbody tr{cursor:pointer}tbody tr:hover{background:#253854}p{color:#cbd5e1}footer{margin:18px 0}#chart svg{display:block;width:100%}#chart{margin:10px 0}#chart rect.hit{cursor:pointer;fill:transparent}#chart rect.hit:hover{fill:#60a5fa22}.rail{height:9px;border-radius:10px;background:#32415a;overflow:hidden;margin:12px 0}.rail i{display:block;background:linear-gradient(90deg,#3b82f6,#34d399);height:100%}input:focus-visible,button:focus-visible{outline:2px solid #34d399}#right{min-width:0}.view{margin-bottom:14px}.mini{font-size:12px;padding:5px 9px}
 @media(max-width:1180px){.metrics{grid-template-columns:repeat(2,1fr)}#panel{grid-template-columns:290px minmax(0,1fr)}}@media(max-width:930px){.half{grid-template-columns:1fr}}@media(max-width:740px){#panel{display:flex;flex-direction:column}aside,#right{width:100%}aside{order:0}main{padding:15px 10px}.metrics{gap:7px}.metrics article{padding:10px}button{font-size:12px;padding:7px 9px}.tool{gap:6px}article{padding:13px}.ctl{margin-top:10px}#mobile{position:sticky;top:0;background:#101b2c;z-index:4;padding:9px;display:flex!important;justify-content:space-between;font-size:12px}.tag{font-size:11px}nav{margin-bottom:8px}}@media print{body{print-color-adjust:exact}button,#mobile{display:none!important}article{break-inside:avoid}}
-.counter{display:flex;align-items:center;gap:4px}.counter button{padding:0;width:33px;height:34px;font-size:19px;color:#60a5fa}.ctl .counter input[type=number]{width:55px;text-align:center;padding:5px 1px}.ctl .line:has(.counter){gap:4px}#pace{background:#15263c;border:1px solid #335683;border-radius:10px;padding:12px;margin:12px -8px}#pace label{font-weight:600;color:#f1f5f9}#pace input[type=range]{accent-color:#34d399;height:24px;margin:6px 0 0}#pace .choices{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:8px 0}#pace button{padding:5px}#pace .active{color:#34d399;background:#123d3a;border-color:#34d399}#pace small{display:block}#pace .interval{color:#94a3b8;font-size:11px;display:flex;justify-content:space-between}#pace .interval button{border:0;background:none;color:#60a5fa;padding:0 6px}#pace .line{gap:4px}</style>
+.counter{display:flex;align-items:center;gap:4px}.counter button{padding:0;width:33px;height:34px;font-size:19px;color:#60a5fa}.ctl .counter input[type=number]{width:55px;text-align:center;padding:5px 1px}.ctl .line:has(.counter){gap:4px}#pace{background:#15263c;border:1px solid #335683;border-radius:10px;padding:12px;margin:12px -8px}#pace label{font-weight:600;color:#f1f5f9}#pace input[type=range]{accent-color:#34d399;height:24px;margin:6px 0 0}#pace .choices{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:8px 0}#pace button{padding:5px}#pace .active{color:#34d399;background:#123d3a;border-color:#34d399}#pace small{display:block}#pace .interval{color:#94a3b8;font-size:11px;display:flex;justify-content:space-between}#pace .interval button{border:0;background:none;color:#60a5fa;padding:0 6px}#pace .line{gap:4px}
+.tabs{display:flex;gap:8px;margin-top:18px}.tabs button{font-weight:600;padding:10px 16px}.tabs button.active{border-color:#34d399;color:#34d399;background:#113b38}
+#directorPanel{min-width:0;scroll-margin-top:44px}.objectives{display:flex;gap:16px;flex-wrap:wrap;margin:0 0 14px}.objectives label{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.objectives input{width:128px}.decision{border-color:#365980;background:linear-gradient(125deg,#1c3049,#121d2e)}.decision h2{font-size:clamp(20px,2vw,28px);margin:14px 0}.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.tiles div{padding:12px;background:#0e1929a6;border-radius:8px}.tiles strong{display:block;color:#f1f5f9;font-size:clamp(17px,1.5vw,25px);margin:5px 0}.decision ol{padding-left:22px;margin-bottom:0}.decision li{padding-left:5px;margin:10px 0;color:#cbd5e1}.decision li::marker,.decision b{color:#60a5fa}.delays{margin-top:14px}#directorPanel article small{display:block;margin-top:6px}
+@media(max-width:1050px){.tiles{grid-template-columns:1fr}.tiles div{padding:8px 12px}.tiles strong{margin:0}.tiles div small{margin:0!important}}
+@media(max-width:740px){#directorPanel{margin-top:12px;order:-1;width:100%}#inputs{scroll-margin-top:48px}#directorPanel .mini{min-height:36px}.tabs button{padding:10px}.objectives label{width:100%;justify-content:space-between}.objectives input{width:100px}.tabs{position:relative}#directorPanel .row{font-size:12px}}
+</style>
 <main><header><div class="brand"><svg width="37" height="37" viewBox="0 0 40 40"><path fill="#60a5fa" d="M2 5h8v21l10 6v8L2 30zM14 0h8v28l-8-5z"/><path fill="#34d399" d="M26 8l10-6v27L26 36z"/></svg>Uber Stroy</div><div class="tool"><button id="save">Сохранить сценарий</button><button id="load" disabled>Вернуть</button><button id="csv">Скачать CSV ↓</button><button id="reset">Сбросить</button></div></header>
 <h1>Финансовая модель</h1><div class="sub">Сценарные данные · Нижний Новгород · Строительные работы · 24 месяца · Все суммы в рублях без НДС</div>
-<nav><div class="tool" id="presets"><button id="start" class="active">Старт · 2 человека</button><button id="growth">Рост · 70</button><button id="scale">Масштаб · 300</button></div><div class="tool"><span id="status" class="sub"></span><label for="month">Расчётный месяц</label><select id="month"></select></div></nav>
+<div class="tabs" role="group" aria-label="Режим работы"><button id="model" class="active">Модель</button><button id="director">Финансовый директор</button></div><nav><div class="tool" id="presets"><button id="start" class="active">Старт · 2 человека</button><button id="growth">Рост · 70</button><button id="scale">Масштаб · 300</button></div><div class="tool"><span id="status" class="sub"></span><label for="month">Расчётный месяц</label><select id="month"></select></div></nav>
 <div id="mobile" style="display:none"></div><div id="panel"><aside id="inputs"></aside><div id="right">
 <div id="metrics" class="metrics"></div><div id="alert"></div>
 <article><div class="line"><h2>План на два года</h2><div class="tool"><button id="fin" class="mini active">Прибыль и деньги</button><button id="sales" class="mini">Оборот и расходы</button></div></div><div class="legend" id="legend"></div><div id="chart"></div><div class="line"><small>Нажмите на график, чтобы выбрать месяц</small><span class="tag" id="focus"></span></div></article>
@@ -18,7 +23,7 @@
 <p>Месяц равен 30 дням. Отгрузки и прямые затраты распределены равномерно, оплата поступает и уходит через указанное число календарных дней. Операционные расходы, налог и кредит списываются в конце месяца. Стартовые остатки по расчётам с контрагентами нулевые. Начальный заём поступает один раз, основной долг гасится равными частями с первого месяца, проценты начисляются на остаток на начало месяца. Непокрытый дефицит не финансируется автоматически. Минимум рассчитан по итогам каждого дня. При дефиците дальнейший план условный.</p>
 <p>Доля месяца рассчитана по годовому темпу городских строительных заказов. В годовых итогах используется сумма заказов за 12 месяцев. База в ценах 2026 года постоянна, её можно изменить. Исходная оценка из исследования Uber Stroy использует прогноз 968 млрд ₽ × 1,7% области × 55% города × 236,208 / 905 для строительства. Это модель спроса на внешний персонал с субподрядом. Весь объём строительных работ города сюда не входит. <a href="https://datainsight.ru/sites/default/files/DI_employment_2025.pdf#page=47">Data Insight и Ventra Go!, с. 47–53</a> · <a href="https://www.gordumannov.ru/?id=188969#page=4">Городская дума</a>.</p>
 <p>Пресеты иллюстрируют разные стартовые масштабы. Сохранение заменяет одну локальную копию в браузере. CSV содержит настройки и расчёты в рублях. Расчёты выполняются без округления промежуточных результатов, показанные деньги округлены. Это сценарная оценка, точность исходных расходов требует сверки с табелями.</p></details>
-</div></div><footer>Uber Stroy　 /　 Демонстрационная модель · версия 1.1　 /　 Данные остаются в вашем браузере</footer></main>
+</div><div id="directorPanel" hidden><div class="objectives"><button class="mini" id="settings">Изменить параметры</button><label>Цель прибыли, ₽/мес. <input id="objective" type="number" min="0" step="10000" value="0"></label><label>Резерв денег, ₽ <input id="buffer" type="number" min="0" step="50000" value="0"></label></div><div id="advice"></div></div></div><footer>Uber Stroy　 /　 Демонстрационная модель · версия 1.2　 /　 Данные остаются в вашем браузере</footer></main>
 <script>
 const $=id=>document.getElementById(id), num=(x,d=0)=>x.toLocaleString('ru-RU',{maximumFractionDigits:d}),rub=x=>num(Math.round(x)||0)+' ₽',pct=x=>num(x,3)+'%',short=x=>Math.abs(x)>=1e6?num(x/1e6,2)+' млн':Math.abs(x)>=1e4?num(x/1000,1)+' тыс.':num(x),tone=x=>x<-.001?'bad':'good',sum=(a,k)=>a.reduce((s,x)=>s+x[k],0)
 const fields=[
@@ -55,14 +60,16 @@ function refreshPace(){
 }
 $('interval').onclick=()=>{wideStep=$('rstep').max==='20';if(!wideStep&&(v.step<0||v.step>20)){v.step=Math.max(0,Math.min(20,v.step));edited()}update()}
 document.querySelectorAll('[data-inc]').forEach(btn=>btn.onclick=()=>{wideStep=false;v.step=Number(btn.dataset.inc);edited();update()})
-function calc(){
-rows=[];let balance=v.own+v.debt,A=[],B=[],ar=0,ap=0;low=balance
+function simulate(v){
+const rows=[];let balance=v.own+v.debt,A=[],B=[],ar=0,ap=0,low=balance
 for(let m=0;m<24;m++){
 let n=Math.max(0,v.n+m*v.step),q=n*v.days,sales=q*v.price,direct=q*(v.price-v.spread+v.fee),gross=sales-direct,op=v.fixed+n*v.over,ebit=gross-op,loan=v.debt*Math.max(0,v.term-m)/v.term,interest=loan*v.rate/100,principal=m<v.term?v.debt/v.term:0,tax=($('basis').selectedIndex?sales:Math.max(0,ebit-interest))*v.tax/100,profit=ebit-interest-tax,open=balance,received=0,paid=0,min=balance
 for(let d=0;d<30;d++){A.push(sales/30);B.push(direct/30);let income=A[A.length-1-v.lag]||0,cost=B[B.length-1-v.pay]||0;received+=income;paid+=cost;balance+=income-cost;if(d===29)balance-=op+tax+interest+principal;min=Math.min(min,balance)}
 ar+=sales-received;ap+=direct-paid;low=Math.min(low,min)
 rows.push({m:m+1,n,q,sales,direct,gross,op,ebit,interest,tax,profit,open,received,paid,principal,cash:balance,min,ar,ap,debt:loan-principal,local:sales*v.share/100,part:sales*12*v.share/(v.market*1e6)})
-}}
+}
+return {rows,low}}
+function calc(){({rows,low}=simulate(v))}
 function year(i){let a=rows.slice(i,i+12);return [sum(a,'sales'),sum(a,'ebit'),sum(a,'profit'),a[11].cash,sum(a,'local')/v.market/10000]}
 function panel(id,title,a){$(id).innerHTML='<h2>'+title+'</h2>'+a.map(([name,x])=>'<div class="row"><span>'+name+'</span><b>'+(typeof x==='number'?rub(x):x)+'</b></div>').join('')}
 function tab(headers,data,sel=-1){return '<table><thead><tr>'+headers.split('|').map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+data.map((r,i)=>'<tr class="'+(sel===i?'sel':'')+'">'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
@@ -92,6 +99,7 @@ panel('unit','Экономика одного человека',[['Разниц�
 $('unit').innerHTML+='<p class="sub">¹ До процентов и налога при текущих расходах. Прибыль основателя зависит от его зарплаты и распределения прибыли.</p>'
 $('annual').innerHTML=tab('Год|Оборот|Опер. прибыль|После % и налога|Деньги на конец|Доля НН',[0,12].map(i=>[i?2:1,...year(i).map((x,j)=>j===4?pct(x):rub(x))]))
 $('table').innerHTML=tab('Мес.|Люди|Смены|Оборот|Опер. прибыль|Прибыль|Остаток|Доля НН',rows.map(t=>[t.m,t.n,num(t.q),num(t.sales),num(t.ebit),num(t.profit),num(t.cash),pct(t.part)]),idx)
+$('mobile').querySelector('a').onclick=e=>{e.preventDefault();$($('directorPanel').hidden?'metrics':'directorPanel').scrollIntoView()};if(!$('directorPanel').hidden){$('mobile').querySelector('a').textContent='К выводам ↑';advise()}
 }
 function update(k){
 v.spread=Math.min(v.price,desiredSpread);$('rspread').max=Math.min(v.price,5000)
@@ -111,11 +119,109 @@ $('chart').onclick=e=>{if(e.target.dataset.i!==undefined)pick(+e.target.dataset.
 $('table').onclick=e=>{let tr=e.target.closest('tbody tr');if(tr)pick(tr.sectionRowIndex)}
 $('month').onchange=render;$('basis').onchange=()=>{edited();render()}
 for(let id in presets)$(id).onclick=()=>{wideStep=false;v={...base,...presets[id]};desiredSpread=v.spread;edited();$(id).classList.add('active');$('month').selectedIndex=$('basis').selectedIndex=0;$('status').textContent='';update()}
-$('reset').onclick=()=>$('start').click()
+$('reset').onclick=()=>{$('objective').value=$('buffer').value=0;$('start').click()}
 for(let id of ['sales','fin'])$(id).onclick=()=>{mode=+(id==='sales');$('fin').classList.toggle('active',!mode);$('sales').classList.toggle('active',!!mode);render()}
 try{saved=JSON.parse(localStorage.getItem('us-fin-v1'));$('load').disabled=!saved}catch{}
-$('save').onclick=()=>{saved={v:{...v},tax:$('basis').selectedIndex,m:$('month').selectedIndex};$('load').disabled=false;try{localStorage.setItem('us-fin-v1',JSON.stringify(saved));$('status').textContent='Сохранено в браузере'}catch{$('status').textContent='Сохранено до закрытия страницы'}}
-$('load').onclick=()=>{if(saved){v={...saved.v};desiredSpread=v.spread;$('basis').selectedIndex=saved.tax;$('month').selectedIndex=saved.m;edited();update();$('status').textContent='Восстановлено'}}
-$('csv').onclick=()=>{let lines=[...all.map(([k,t])=>[t,v[k]]),['Налоговая база',$('basis').value],[],['Месяц','Люди','Смены','Оборот','Прямые затраты','Валовой доход','Опер. расходы','Опер. прибыль','Проценты','Налог','Прибыль','Деньги в начале','Поступления','Оплачено прямых','Тело займа','Деньги в конце','Минимум','Дебиторы','Кредиторы','Остаток долга','Заказы в НН','Доля НН %'],...rows.map(r=>Object.values(r).map(x=>+x.toFixed(5)))];let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+lines.map(l=>l.map(x=>typeof x==='number'?String(x).replace('.',','):x).join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='uber-stroy-24m.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+$('save').onclick=()=>{saved={v:{...v},target:$('objective').value,reserve:$('buffer').value,tax:$('basis').selectedIndex,m:$('month').selectedIndex};$('load').disabled=false;try{localStorage.setItem('us-fin-v1',JSON.stringify(saved));$('status').textContent='Сохранено в браузере'}catch{$('status').textContent='Сохранено до закрытия страницы'}}
+$('load').onclick=()=>{if(saved){v={...saved.v};$('objective').value=saved.target||0;$('buffer').value=saved.reserve||0;desiredSpread=v.spread;$('basis').selectedIndex=saved.tax;$('month').selectedIndex=saved.m;edited();update();$('status').textContent='Восстановлено'}}
+$('csv').onclick=()=>{let lines=[['Цель прибыли в месяц',Number($('objective').value)],['Резерв',Number($('buffer').value)],...all.map(([k,t])=>[t,v[k]]),['Налоговая база',$('basis').value],[],['Месяц','Люди','Смены','Оборот','Прямые затраты','Валовой доход','Опер. расходы','Опер. прибыль','Проценты','Налог','Прибыль','Деньги в начале','Поступления','Оплачено прямых','Тело займа','Деньги в конце','Минимум','Дебиторы','Кредиторы','Остаток долга','Заказы в НН','Доля НН %'],...rows.map(r=>Object.values(r).map(x=>+x.toFixed(5)))];let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+lines.map(l=>l.map(x=>typeof x==='number'?String(x).replace('.',','):x).join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='uber-stroy-24m.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+// Проверяем сценарии на том же дневном движении денег, что и в основной модели.
+const cashOK=x=>x>=-0.0001
+function firstTrue(a,b,test){
+ if(a>b||!test(b))return null
+ while(a<b){const m=Math.floor((a+b)/2);if(test(m))b=m;else a=m+1}
+ return a
+}
+// Минимум остатков вогнут по сумме займа и по постоянной численности.
+// Сперва ищем вершину, затем левую границу допустимого интервала.
+function firstFunded(a,b,score){
+ if(a>b)return null
+ if(cashOK(score(a)))return a
+ let l=a,h=b
+ while(h-l>5){
+  const d=Math.floor((h-l)/3),x=l+d,y=h-d
+  if(score(x)<score(y)-1e-6)l=x+1;else h=y-1
+ }
+ for(let i=l;i<=h;i++)if(cashOK(score(i)))return firstTrue(a,i,x=>cashOK(score(x)))
+ return null
+}
+function directorPlan(v,r,target,buffer){
+ const tax=v.tax/100,turnover=$('basis').selectedIndex===1
+ const per=v.days*(v.spread-v.fee-(turnover?v.price*tax:0))-v.over
+ const required=target/(turnover?1:1-tax)
+ const needed=required+v.fixed+r.interest
+ const people=per>0?Math.max(1,Math.ceil(needed/per-1e-9)):null
+ const floor=r.q?Math.ceil(v.fee+(turnover?v.price*tax:0)+(needed+r.n*v.over)/r.q-1e-9):null
+ const cost=v.price-v.spread
+ const price=r.q?Math.ceil((cost+v.fee+(needed+r.n*v.over)/r.q)/(turnover?1-tax:1)-1e-9):null
+ const budget=Math.floor(r.n*per-r.interest-required+1e-8)
+ const run=patch=>simulate({...v,...patch})
+ const safe=firstTrue(0,Math.min(v.price,5000),x=>cashOK(run({spread:x}).low-buffer))
+ const permanent=per>0?Math.max(1,Math.ceil((required+v.fixed+v.debt*v.rate/100)/per-1e-9)):null
+ const team=permanent===null?null:firstFunded(permanent,4000,n=>run({n,step:0}).low-buffer)
+ const limit=firstTrue(0,90,x=>cashOK(run({lag:90-x}).low-buffer))
+ const stableBudget=Math.min(5000000,Math.floor(Math.min(...rows.map(t=>t.n*per-required))+1e-8))
+ const tryFixed=stableBudget<0?null:firstTrue(0,stableBudget,x=>cashOK(run({fixed:stableBudget-x,debt:0}).low-buffer))
+ const lean=tryFixed===null?null:stableBudget-tryFixed
+ const leanLag=stableBudget<0?null:firstTrue(0,90,x=>cashOK(run({fixed:stableBudget,debt:0,lag:90-x}).low-buffer))
+ const variants=[...new Set([0,7,14,30,45,60,v.lag])].sort((a,b)=>a-b).map(lag=>{
+  const now=run({lag}),free=run({lag,debt:0})
+  const debt=firstFunded(0,50000,x=>run({lag,debt:x*1000}).low-buffer)
+  const amount=debt===null?null:debt*1000
+  return {lag,now:now.low,free:free.low,amount,interest:amount===null?null:sum(run({lag,debt:amount}).rows,'interest')}
+ })
+ return {lean,leanLag,stableBudget,people,per,floor,price,budget,safe,team,limit:limit===null?null:90-limit,variants}
+}
+let latestPlan=null
+function advise(){
+ if($('directorPanel').hidden)return
+ const target=Number($('objective').value),buffer=Number($('buffer').value)
+ if(![target,buffer].every(x=>Number.isSafeInteger(x)&&x>=0&&x<=1e9)){
+ $('advice').innerHTML='<p>Введите целые суммы от 0 до 1 млрд ₽.</p>';return}
+ const r=rows[$('month').selectedIndex],z=latestPlan=directorPlan(v,r,target,buffer)
+ const debt=z.variants.find(x=>x.lag===v.lag),deficit=Math.max(0,Math.ceil(buffer-low-1e-5)),first=rows.find(x=>!cashOK(x.min-buffer))
+ const fmt=x=>x===null?'Нет решения':rub(x),who=x=>x===null?'Нет решения':num(x)+' чел.'
+ const headline=!v.days?'Задайте оплаченные смены':z.per<=0?'Сначала восстановите вклад с человека':first?'Сначала закройте дефицит денег':r.profit<target?'Денег хватает, но цель по прибыли не достигнута':'План проходит проверку по деньгам и прибыли'
+ const actions=[]
+ if(!r.q)actions.push('В выбранном месяце нет оплаченных смен. Проверьте загрузку и размер команды.')
+ else if(r.profit<target){
+ actions.push('При выплате поставщику '+rub(v.price-v.spread)+' для цели нужна цена от <b>'+rub(z.price)+'</b> за смену. '+(z.budget>=0?'Если цену сохранить, постоянные расходы должны быть не выше <b>'+rub(z.budget)+'</b> в месяц.':'Даже без постоянных расходов текущих условий недостаточно.'))
+ }else actions.push('В месяце '+r.m+' прибыль '+rub(r.profit)+'. Запас сверх цели составляет <b>'+rub(r.profit-target)+'</b>.')
+ if(z.team===null)actions.push('Среди постоянных бригад от 1 до 4 000 человек при текущем финансировании нет варианта, который одновременно выполняет цель каждый месяц и сохраняет резерв. Не наращивайте штат только ради безубыточности.')
+ else actions.push('Для стабильной загрузки проверьте заказы на <b>'+who(z.team)+'</b> с первого месяца без прироста. Это минимальная постоянная команда, которая выполняет цель и сохраняет резерв весь период.')
+ if(z.limit===null)actions.push('Даже оплата в день работы не сохраняет нужный остаток. Проверьте постоянные расходы, цену и аванс до начала работ.')
+ else actions.push('При текущем графике можно согласовать до <b>'+z.limit+' дн.</b> отсрочки. '+(v.lag>z.limit?'Сократите срок минимум на '+(v.lag-z.limit)+' дн.':'Заданный срок укладывается в расчёт.'))
+ if(debt.amount===null)actions.push('При заданных процентах и сроке погашения ни одна сумма займа до 50 млн ₽ с шагом 1 000 ₽ не сохраняет резерв. Не приравнивайте кассовый дефицит к сумме кредита.')
+ else actions.push((debt.amount===0?'Можно обойтись без займа.':'Расчётный минимум займа на старте <b>'+rub(debt.amount)+'</b> с процентами '+rub(debt.interest)+' за первые 24 месяца.')+' Проверьте договор и запас на задержки до привлечения денег.')
+ if(v.term>24&&v.debt)actions.push('К концу плана останется вернуть '+rub(rows[23].debt)+'. Продлите проверку на остаток срока перед решением.')
+ const leanText=z.lean!==null?'При вашем графике и отсрочке '+v.lag+' дн. предел постоянных расходов <b>'+rub(z.lean)+' в месяц</b>. Это верхняя граница, при которой каждый месяц выполняется цель по прибыли и сохраняется резерв.':z.stableBudget<0?'Даже без кредита и постоянных расходов цель по прибыли достигается не каждый месяц. Измените маржу или загрузку.':z.leanLag!==null?'При текущей отсрочке резерв не сохраняется даже без постоянных расходов. Проверьте вариант с расходами до <b>'+rub(z.stableBudget)+'</b> в месяц и оплатой максимум через <b>'+(90-z.leanLag)+' дн.</b>':'Не получилось сохранить резерв при максимальных расходах по цели даже с оплатой в день работы. Проверьте аванс и график выплат.'
+ const tiles=[['Людей для цели',who(z.people),'При текущей марже'],['Маржа за смену',z.floor===null?'Нет смен':rub(z.floor),z.floor>v.price?'Выше цены клиента':'При текущем составе'],['Дефицит с учётом резерва',rub(deficit),first?'Впервые в месяце '+first.m:'На горизонте 24 мес.']]
+ $('advice').innerHTML='<article class="decision"><div class="line"><span class="tag">Месяц '+r.m+' · '+r.n+' чел. · '+r.q+' смен</span><small>Проверка на 24 месяца</small></div><h2 class="'+(first||r.profit<target?'warn':'good')+'">'+headline+'</h2><div class="tiles">'+tiles.map(t=>'<div><small>'+t[0]+'</small><strong>'+t[1]+'</strong><small>'+t[2]+'</small></div>').join('')+'</div><ol>'+actions.map(x=>'<li>'+x+'</li>').join('')+'</ol></article>'+
+ '<article style="margin-top:14px"><h2 class="good">Вариант без займа</h2><p>'+leanText+'</p><small>Проверка предполагает, что расходы можно изменить с первого месяца. Учитывайте зарплату основателя и реальные обязательства. Оценка ограничена 5 млн ₽ в месяц.</small></article>'+
+ '<div class="half"><article id="crew"></article><article id="credit"></article></div>'+
+ '<article class="delays"><h2>Как отсрочка меняет потребность в деньгах</h2><p class="sub">Сравнение при той же команде и цене. Остатки показывают худший день за 24 месяца. Выберите строку, чтобы проверить срок в модели.</p><div class="wide">'+tab('Дней|Без займа|С текущим займом|Нужный заём¹|Проценты¹',z.variants.map(x=>['<button class="mini" data-lag="'+x.lag+'">'+x.lag+' дн.</button>',... [x.free,x.now].map(y=>'<span class="'+tone(y-buffer)+'">'+rub(y)+'</span>'),x.amount===null?'Не подходит':rub(x.amount),x.amount===null?'·':rub(x.interest)]),z.variants.indexOf(debt))+'</div><p class="sub">¹ Полная сумма нового займа вместо текущего. Шаг 1 000 ₽, предел 50 млн ₽. Проценты за 24 месяца. При сроке свыше 24 месяцев часть долга останется. Каждая строка проверяет сохранение резерва, без требования прибыли.</p></article>'+
+ '<details><summary>Как работает финансовый директор</summary><p>Это расчётный агент в браузере. Он пересчитывает рекомендации по вашим вводным без передачи их внешним сервисам. Пороги по людям и марже относятся к выбранному месяцу и включают проценты и заданный налог. Они проверяются по отдельности. Вклад учитывает переменные затраты и налог с оборота, если он включён.</p><p>Порог маржи при фиксированной цене предполагает изменение выплаты поставщику. Цена для цели рассчитана при неизменной выплате. Проверка денег использует фактический график модели с первого месяца. Минимальная постоянная бригада проверяется отдельно без прироста. Дефицит показывает, сколько нужно дополнительно собственных средств без возврата в течение плана.</p><p>Прогноз предполагает полную оплату заказов. Просрочки, доступность бригад и подтверждённые объёмы клиентских договоров требуют отдельной проверки. Все суммы без НДС. При нулевой налоговой ставке налог не вычитается.</p></details>'
+ panel('crew','Экономика · месяц '+r.m,[['Вклад с человека',z.per],['Прибыль по плану',r.profit],['Цена для цели',z.price===null?'Нет смен':rub(z.price)],['Лимит постоянных затрат',z.budget<0?'Цель недостижима':rub(z.budget)],['Маржа для резерва¹',fmt(z.safe)]])
+ $('crew').insertAdjacentHTML('beforeend','<small>¹ За смену на все 24 месяца при той же цене. Предел проверки '+rub(Math.min(5000,v.price))+'.</small>')
+ panel('credit','Финансирование · 24 месяца',[['Заданный заём',v.debt],['Минимум денег',low],['Минимум без займа',debt.free],['Проценты по плану',sum(rows,'interest')],['Нужный заём',fmt(debt.amount)]])
+ $('credit').insertAdjacentHTML('beforeend','<small>Если необходимый заём больше нуля, проверьте прибыль с новыми процентами.</small>')
+ $('advice').querySelectorAll('tbody tr').forEach((tr,i)=>tr.onclick=()=>{v.lag=z.variants[i].lag;edited();update()})
+}
+function showPage(){
+ const on=location.hash==='#cfo'
+ $('right').hidden=on;$('directorPanel').hidden=!on
+ for(const key of ['director','model']){const active=on===(key==='director');$(key).classList.toggle('active',active);$(key).setAttribute('aria-pressed',String(active))}
+ $('mobile').querySelector('a').textContent=on?'К выводам ↑':'Доля '+pct(rows[$('month').selectedIndex].part)+' ↓'
+ $('mobile').querySelector('a').href=on?'#cfo':'#metrics'
+ $('mobile').querySelector('a').onclick=e=>{e.preventDefault();$(on?'directorPanel':'metrics').scrollIntoView()}
+ advise()
+}
+$('director').onclick=()=>{history.replaceState(null,'','#cfo');showPage();if(innerWidth<=740)$('directorPanel').scrollIntoView()}
+$('model').onclick=()=>{history.replaceState(null,'','#model');showPage()}
+$('settings').onclick=()=>$('inputs').scrollIntoView()
+window.addEventListener('hashchange',showPage)
+$('objective').oninput=$('buffer').oninput=advise
+
 update()
+showPage()
 </script></html>

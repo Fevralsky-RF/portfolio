@@ -1,0 +1,121 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Uber Stroy · Финансовая модель</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f1f5f9;background:radial-gradient(ellipse at 30% 0,#172640,transparent 55%),#0f1419;font:14px/1.5 system-ui;font-variant-numeric:tabular-nums;color-scheme:dark}main{max-width:1550px;margin:auto;padding:24px 3%}header,nav,.line,.row,.tool{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{padding-bottom:18px;border-bottom:1px solid #293852}h1{font-size:clamp(23px,3vw,34px);letter-spacing:-1px;margin:12px 0 2px}h2{font-size:17px;margin:0 0 12px}b{font-weight:620}.brand{display:flex;gap:12px;align-items:center;font-size:21px;font-weight:720;letter-spacing:-.7px}small,.sub,footer{color:#9eafc7;font-size:12px}button,input,select{font:inherit;color:inherit;background:#152034;border:1px solid #314665;border-radius:7px;padding:7px 12px;cursor:pointer}button:hover,button.active{background:#203e6b;border-color:#60a5fa}button:disabled{opacity:.45}nav{margin:15px 0 20px}article,aside,details{background:linear-gradient(130deg,#1b2639,#131b29);border:1px solid #263d5a;box-shadow:0 8px 26px #05091426;border-radius:12px;padding:18px;min-width:0}aside{background:#131d2b;padding:0;align-self:start}details{margin-top:14px}aside details{background:none;border:none;box-shadow:none;border-radius:0;margin:0;border-bottom:1px solid #263d5a}summary{cursor:pointer;font-weight:600;color:#cbd5e1}aside summary{color:#60a5fa}summary::marker{color:#60a5fa}label{color:#cbd5e1;font-size:13px}.ctl{margin-top:15px}.ctl input[type=number]{width:99px;text-align:right;font-size:13px;padding:4px 5px;color:#f1f5f9;background:#0f1725;cursor:text;appearance:textfield}.ctl input::-webkit-inner-spin-button{appearance:none}input[type=range]{width:100%;margin:7px 0 0;accent-color:#60a5fa;cursor:ew-resize;height:14px}#panel{display:grid;grid-template-columns:322px minmax(0,1fr);gap:18px}.metrics,.half{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.metrics{grid-template-columns:repeat(4,minmax(0,1fr))}.metrics article{padding:14px}.val{font-size:clamp(20px,1.9vw,31px);letter-spacing:-.8px;font-weight:660;margin:5px 0;white-space:nowrap}.good{color:#34d399}.bad{color:#f87171}.blue,a{color:#60a5fa}.warn{color:#fbbf24}#alert{padding:12px 16px;background:#1e293b88;border-left:3px solid;margin:14px 0;border-radius:4px}.half{margin-top:14px}.row{font-size:13px;padding:6px 0;border-bottom:1px solid #273952;color:#cbd5e1}.row b{color:#f1f5f9}.row:last-child{border:0}.tag{color:#60a5fa;background:#3b82f61a;padding:5px 9px;border-radius:6px;font-size:12px}.legend{font-size:12px;display:flex;gap:15px;flex-wrap:wrap}.wide{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:12px}td,th{text-align:right;padding:8px;border-bottom:1px solid #273952}th{color:#94bdf7}td:first-child,th:first-child{text-align:left}tr.sel{background:#3b82f622}tbody tr{cursor:pointer}tbody tr:hover{background:#253854}p{color:#cbd5e1}footer{margin:18px 0}#chart svg{display:block;width:100%}#chart{margin:10px 0}#chart rect.hit{cursor:pointer;fill:transparent}#chart rect.hit:hover{fill:#60a5fa22}.rail{height:9px;border-radius:10px;background:#32415a;overflow:hidden;margin:12px 0}.rail i{display:block;background:linear-gradient(90deg,#3b82f6,#34d399);height:100%}input:focus-visible,button:focus-visible{outline:2px solid #34d399}#right{min-width:0}.view{margin-bottom:14px}.mini{font-size:12px;padding:5px 9px}
+@media(max-width:1180px){.metrics{grid-template-columns:repeat(2,1fr)}#panel{grid-template-columns:290px minmax(0,1fr)}}@media(max-width:930px){.half{grid-template-columns:1fr}}@media(max-width:740px){#panel{display:flex;flex-direction:column}aside,#right{width:100%}aside{order:0}main{padding:15px 10px}.metrics{gap:7px}.metrics article{padding:10px}button{font-size:12px;padding:7px 9px}.tool{gap:6px}article{padding:13px}.ctl{margin-top:10px}#mobile{position:sticky;top:0;background:#101b2c;z-index:4;padding:9px;display:flex!important;justify-content:space-between;font-size:12px}.tag{font-size:11px}nav{margin-bottom:8px}}@media print{body{print-color-adjust:exact}button,#mobile{display:none!important}article{break-inside:avoid}}
+.counter{display:flex;align-items:center;gap:4px}.counter button{padding:0;width:33px;height:34px;font-size:19px;color:#60a5fa}.ctl .counter input[type=number]{width:55px;text-align:center;padding:5px 1px}.ctl .line:has(.counter){gap:4px}#pace{background:#15263c;border:1px solid #335683;border-radius:10px;padding:12px;margin:12px -8px}#pace label{font-weight:600;color:#f1f5f9}#pace input[type=range]{accent-color:#34d399;height:24px;margin:6px 0 0}#pace .choices{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:8px 0}#pace button{padding:5px}#pace .active{color:#34d399;background:#123d3a;border-color:#34d399}#pace small{display:block}#pace .interval{color:#94a3b8;font-size:11px;display:flex;justify-content:space-between}#pace .interval button{border:0;background:none;color:#60a5fa;padding:0 6px}#pace .line{gap:4px}</style>
+<main><header><div class="brand"><svg width="37" height="37" viewBox="0 0 40 40"><path fill="#60a5fa" d="M2 5h8v21l10 6v8L2 30zM14 0h8v28l-8-5z"/><path fill="#34d399" d="M26 8l10-6v27L26 36z"/></svg>Uber Stroy</div><div class="tool"><button id="save">Сохранить сценарий</button><button id="load" disabled>Вернуть</button><button id="csv">Скачать CSV ↓</button><button id="reset">Сбросить</button></div></header>
+<h1>Финансовая модель</h1><div class="sub">Сценарные данные · Нижний Новгород · Строительные работы · 24 месяца · Все суммы в рублях без НДС</div>
+<nav><div class="tool" id="presets"><button id="start" class="active">Старт · 2 человека</button><button id="growth">Рост · 70</button><button id="scale">Масштаб · 300</button></div><div class="tool"><span id="status" class="sub"></span><label for="month">Расчётный месяц</label><select id="month"></select></div></nav>
+<div id="mobile" style="display:none"></div><div id="panel"><aside id="inputs"></aside><div id="right">
+<div id="metrics" class="metrics"></div><div id="alert"></div>
+<article><div class="line"><h2>План на два года</h2><div class="tool"><button id="fin" class="mini active">Прибыль и деньги</button><button id="sales" class="mini">Оборот и расходы</button></div></div><div class="legend" id="legend"></div><div id="chart"></div><div class="line"><small>Нажмите на график, чтобы выбрать месяц</small><span class="tag" id="focus"></span></div></article>
+<div class="half"><article id="pl"></article><article id="cash"></article><article id="local"></article><article id="unit"></article></div>
+<details open><summary>Итоги по годам</summary><div id="annual" class="wide"></div></details>
+<details open><summary>Помесячный план · выберите строку для разбора</summary><div id="table" class="wide" style="max-height:430px"></div></details>
+<details><summary>Формулы, допущения и источники</summary>
+<p>Модель для однородной группы исполнителей. Численность меняется на заданное число человек с начала каждого следующего месяца, минимум ноль. Указаны оплаченные смены. Цена клиента и выплата поставщику связаны через разницу за смену. При изменении цены разница фиксирована. Максимальная разница ограничена ценой.</p>
+<p>Операционная прибыль равна числу смен, умноженному на разницу за вычетом прямых доплат, минус расходы на людей и постоянные расходы. Учитывайте начисления, компенсации, транспорт и стоимость труда основателя один раз. Условный налог берётся с оборота или с положительной месячной прибыли после процентов. По умолчанию ноль. Фактический налоговый режим, НДС, амортизация и льготы не моделируются.</p>
+<p>Месяц равен 30 дням. Отгрузки и прямые затраты распределены равномерно, оплата поступает и уходит через указанное число календарных дней. Операционные расходы, налог и кредит списываются в конце месяца. Стартовые остатки по расчётам с контрагентами нулевые. Начальный заём поступает один раз, основной долг гасится равными частями с первого месяца, проценты начисляются на остаток на начало месяца. Непокрытый дефицит не финансируется автоматически. Минимум рассчитан по итогам каждого дня. При дефиците дальнейший план условный.</p>
+<p>Доля месяца рассчитана по годовому темпу городских строительных заказов. В годовых итогах используется сумма заказов за 12 месяцев. База в ценах 2026 года постоянна, её можно изменить. Исходная оценка из исследования Uber Stroy использует прогноз 968 млрд ₽ × 1,7% области × 55% города × 236,208 / 905 для строительства. Это модель спроса на внешний персонал с субподрядом. Весь объём строительных работ города сюда не входит. <a href="https://datainsight.ru/sites/default/files/DI_employment_2025.pdf#page=47">Data Insight и Ventra Go!, с. 47–53</a> · <a href="https://www.gordumannov.ru/?id=188969#page=4">Городская дума</a>.</p>
+<p>Пресеты иллюстрируют разные стартовые масштабы. Сохранение заменяет одну локальную копию в браузере. CSV содержит настройки и расчёты в рублях. Расчёты выполняются без округления промежуточных результатов, показанные деньги округлены. Это сценарная оценка, точность исходных расходов требует сверки с табелями.</p></details>
+</div></div><footer>Uber Stroy　 /　 Демонстрационная модель · версия 1.1　 /　 Данные остаются в вашем браузере</footer></main>
+<script>
+const $=id=>document.getElementById(id), num=(x,d=0)=>x.toLocaleString('ru-RU',{maximumFractionDigits:d}),rub=x=>num(Math.round(x)||0)+' ₽',pct=x=>num(x,3)+'%',short=x=>Math.abs(x)>=1e6?num(x/1e6,2)+' млн':Math.abs(x)>=1e4?num(x/1000,1)+' тыс.':num(x),tone=x=>x<-.001?'bad':'good',sum=(a,k)=>a.reduce((s,x)=>s+x[k],0)
+const fields=[
+['Команда и смены',['n','Людей на старте',2,0,4000,1],['step','Прирост, чел./мес.',1,-50,200,1],['days','Смен на человека',20,0,30,1],['price','Цена смены клиенту, ₽',5000,100,20000,50],['spread','Маржа за смену, ₽',600,0,5000,10],['fee','Доплаты за смену, ₽',0,0,3000,10]],
+['Капитал и расчёты',['debt','Сумма займа, ₽',1000000,0,50000000,50000],['rate','Ставка, % в месяц',2,0,10,.1],['term','Срок займа, мес.',12,1,60,1],['own','Свои деньги, ₽',500000,0,50000000,10000],['lag','Отсрочка клиента, дн.',14,0,90,1],['pay','Выплаты через, дн.',0,0,90,1]],
+['Расходы и налог',['over','На человека, ₽/мес.',5000,0,20000,100],['fixed','Фикс. расходы, ₽/мес.',300000,0,5000000,5000],['tax','Условная ставка, %',0,0,40,.1]],
+['Городской рынок',['share','Стройки НН, % заказов',100,0,100,1],['market','Рынок в год, млн ₽',968000*.017*.55*236.208/905,100,15000,.001],['goal','Целевая доля, %',15,1,30,1]]]
+const all=fields.flatMap(x=>x.slice(1)),base=Object.fromEntries(all.map(x=>[x[0],x[2]])),presets={start:{},growth:{n:70,step:10,debt:3000000,own:1500000},scale:{n:300,step:0,debt:0,own:15000000}}
+let desiredSpread=base.spread,v={...base},rows=[],low=0,mode=0,saved=null
+$('inputs').innerHTML=fields.map(([title,...list],i)=>'<details '+(i<2?'open':'')+'><summary>'+title+'</summary>'+list.map(([k,t,d,min,max,step])=>'<div class="ctl"><div class="line"><label for="i'+k+'">'+t+'</label><input id="i'+k+'" type="number" min="'+min+'" max="'+max+'" step="any"></div><input aria-label="'+t+'" id="r'+k+'" type="range" min="'+min+'" max="'+max+'" step="'+step+'"></div>').join('')+(i===2?'<label>Налоговая база <select id="basis"><option>Прибыль</option><option>Оборот</option></select></label>':'')+(i===0?'<div class="tag" id="payout"></div>':'')+'</details>').join('')
+$('month').innerHTML=Array.from({length:24},(_,i)=>'<option>Месяц '+(i+1)+'</option>').join('')
+for(const k of ['n','step']){
+ const field=$('i'+k),wrap=document.createElement('div')
+ wrap.className='counter';field.before(wrap);wrap.append(field)
+ for(const dir of [-1,1]){
+ const btn=document.createElement('button')
+ btn.id=k+(dir>0?'Plus':'Minus');btn.textContent=dir>0?'+':'−'
+ btn.setAttribute('aria-label',(dir>0?'Увеличить':'Уменьшить')+(k==='n'?' число людей на старте':' месячный прирост')+' на одного человека')
+ btn.onclick=()=>{const r=$('r'+k);if(k==='step'&&(v[k]+dir<0||v[k]+dir>20)){wideStep=true;r.min=-50;r.max=200}r.value=v[k]+dir;r.dispatchEvent(new Event('input'))}
+ if(dir>0)wrap.append(btn);else wrap.prepend(btn)
+ }
+}
+const pace=$('rstep').closest('.ctl');pace.id='pace'
+pace.querySelector('label').textContent='Прирост за месяц'
+pace.insertAdjacentHTML('beforeend','<div class="interval"><span id="lo"></span><button id="interval"></button><span id="hi"></span></div><div class="choices">'+[1,4,8,12].map(x=>'<button data-inc="'+x+'" aria-label="Прибавлять '+x+' в месяц">+'+x+'</button>').join('')+'</div><small id="headcounts"></small>')
+let wideStep=false
+function refreshPace(){
+ const w=wideStep||v.step<0||v.step>20
+ $('rstep').min=w?-50:0;$('rstep').max=w?200:20;$('rstep').value=v.step
+ $('lo').textContent=w?'−50':'0';$('hi').textContent=w?'+200':'+20'
+ $('interval').textContent=w?'Сузить до 0…20':'Шкала −50…+200'
+ document.querySelectorAll('[data-inc]').forEach(btn=>{const on=Number(btn.dataset.inc)===v.step;btn.classList.toggle('active',on);btn.setAttribute('aria-pressed',String(on))})
+ $('headcounts').textContent='12-й месяц · '+num(rows[11].n)+' чел.　24-й · '+num(rows[23].n)+' чел.'
+}
+$('interval').onclick=()=>{wideStep=$('rstep').max==='20';if(!wideStep&&(v.step<0||v.step>20)){v.step=Math.max(0,Math.min(20,v.step));edited()}update()}
+document.querySelectorAll('[data-inc]').forEach(btn=>btn.onclick=()=>{wideStep=false;v.step=Number(btn.dataset.inc);edited();update()})
+function calc(){
+rows=[];let balance=v.own+v.debt,A=[],B=[],ar=0,ap=0;low=balance
+for(let m=0;m<24;m++){
+let n=Math.max(0,v.n+m*v.step),q=n*v.days,sales=q*v.price,direct=q*(v.price-v.spread+v.fee),gross=sales-direct,op=v.fixed+n*v.over,ebit=gross-op,loan=v.debt*Math.max(0,v.term-m)/v.term,interest=loan*v.rate/100,principal=m<v.term?v.debt/v.term:0,tax=($('basis').selectedIndex?sales:Math.max(0,ebit-interest))*v.tax/100,profit=ebit-interest-tax,open=balance,received=0,paid=0,min=balance
+for(let d=0;d<30;d++){A.push(sales/30);B.push(direct/30);let income=A[A.length-1-v.lag]||0,cost=B[B.length-1-v.pay]||0;received+=income;paid+=cost;balance+=income-cost;if(d===29)balance-=op+tax+interest+principal;min=Math.min(min,balance)}
+ar+=sales-received;ap+=direct-paid;low=Math.min(low,min)
+rows.push({m:m+1,n,q,sales,direct,gross,op,ebit,interest,tax,profit,open,received,paid,principal,cash:balance,min,ar,ap,debt:loan-principal,local:sales*v.share/100,part:sales*12*v.share/(v.market*1e6)})
+}}
+function year(i){let a=rows.slice(i,i+12);return [sum(a,'sales'),sum(a,'ebit'),sum(a,'profit'),a[11].cash,sum(a,'local')/v.market/10000]}
+function panel(id,title,a){$(id).innerHTML='<h2>'+title+'</h2>'+a.map(([name,x])=>'<div class="row"><span>'+name+'</span><b>'+(typeof x==='number'?rub(x):x)+'</b></div>').join('')}
+function tab(headers,data,sel=-1){return '<table><thead><tr>'+headers.split('|').map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+data.map((r,i)=>'<tr class="'+(sel===i?'sel':'')+'">'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+function draw(idx){
+let a=mode?rows.map(r=>r.sales):rows.map(r=>r.profit),b=mode?rows.map(r=>r.direct+r.op):rows.map(r=>r.cash),max=Math.max(1,...a,...b),min=Math.min(0,...a,...b),x=i=>92+i*30,y=v=>20+177*(max-v)/(max-min),zero=y(0)
+let h='<svg viewBox="0 0 816 234" role="img" aria-label="Динамика за 24 месяца">'
+for(let j=0;j<=4;j++){let v=min+(max-min)*j/4;h+='<path stroke="#304058" d="M75 '+y(v)+'H810"/><text x="66" y="'+(y(v)+4)+'" text-anchor="end" fill="#9eafc7" font-size="12">'+short(v)+'</text>'}
+h+='<path stroke="#8195b4" d="M75 '+zero+'H810"/>'
+a.forEach((v,i)=>{h+='<rect rx="2" x="'+(x(i)-9)+'" y="'+Math.min(y(v),zero)+'" width="18" height="'+Math.abs(zero-y(v))+'" fill="'+(v<0?'#f87171':'#34d399')+'" opacity=".8"/><text x="'+x(i)+'" y="220" fill="#aebed5" font-size="12" text-anchor="middle">'+(i+1)+'</text>'})
+h+='<polyline stroke="#60a5fa" fill="none" stroke-width="3" points="'+b.map((v,i)=>x(i)+','+y(v)).join(' ')+'"/><path stroke="#fbbf24" stroke-dasharray="4 4" d="M'+x(idx)+' 8V201"/><circle cx="'+x(idx)+'" cy="'+y(b[idx])+'" r="5" fill="#60a5fa"/>'
+a.forEach((v,i)=>h+='<rect class="hit" data-i="'+i+'" x="'+(x(i)-15)+'" y="0" width="30" height="230"><title>Месяц '+(i+1)+' · '+rub(v)+' / '+rub(b[i])+'</title></rect>')
+$('chart').innerHTML=h+'</svg>';$('legend').innerHTML=mode?'<span class="good">▮ Оборот</span><span class="blue">━ Прямые и операционные расходы</span>':'<span class="good">▮ Прибыль после процентов и налога</span><span class="bad">▮ Убыток</span><span class="blue">━ Деньги на конец месяца</span>'
+}
+function render(){
+calc();refreshPace();let idx=$('month').selectedIndex,r=rows[idx],neg=rows.find(x=>x.min<-.005),first=rows.find(x=>x.profit>.005),unit=v.days*(v.spread-v.fee)-v.over,share=r.part,needed=v.days*v.price*v.share>0?Math.ceil(v.market*1e6*v.goal/(12*v.days*v.price*v.share)):null
+$('metrics').innerHTML=[['Оборот',short(r.sales)+' ₽','blue',num(r.q)+' смен'],['Прибыль',short(r.profit)+' ₽',tone(r.profit),r.sales?'Рентабельность '+pct(r.profit/r.sales*100):'Нет выручки'],['Остаток денег',short(r.cash)+' ₽',tone(r.cash),'После платежей'],['Доля рынка НН',pct(share),'blue','По темпу месяца']].map(([n,x,c,note])=>'<article><small>'+n+'</small><div class="val '+c+'">'+x+'</div><small>'+note+'</small></article>').join('')
+$('alert').className=neg?'warn':'good';$('alert').innerHTML=neg?'<b>Не хватает '+rub(-low)+'</b> на горизонте двух лет. Первый дефицит в месяце '+neg.m+', максимум в месяце '+rows.find(x=>x.min===low).m+'.':'Денег хватает на 24 месяца. Минимальный остаток '+rub(low)+'.'
+$('payout').textContent='Поставщику за смену  '+rub(v.price-v.spread)+(desiredSpread>v.price?' · маржа ограничена ценой':'')
+$('mobile').innerHTML='<b>М'+r.m+' · '+num(r.n)+' чел.</b><span class="'+tone(r.profit)+'">'+short(r.profit)+' ₽</span><a href="#metrics">Доля '+pct(share)+' ↓</a>'
+$('focus').textContent='Месяц '+r.m+' · '+num(r.n)+' человек · '+num(r.q)+' смен'
+draw(idx)
+panel('pl','Прибыль · месяц '+r.m,[['Выручка',r.sales],['Прямые затраты',-r.direct],['Валовой доход',r.gross],['Расходы на команду',-v.over*r.n],['Постоянные расходы',-v.fixed],['Операционная прибыль',r.ebit],['Проценты',-r.interest],['Условный налог',-r.tax],['Итого за месяц',r.profit]])
+panel('cash','Движение денег',[['В начале месяца',r.open],['Оплата клиентов',r.received],['Прямые выплаты',-r.paid],['Операционные и налог',-r.op-r.tax],['Проценты и тело займа',-r.interest-r.principal],['В конце месяца',r.cash],['Осталось вернуть банку',r.debt],['Должны клиенты',r.ar],['К выплате поставщикам',r.ap]])
+panel('local','Строительный рынок НН',[['Объём рынка в год',rub(v.market*1e6)],['Ваши заказы в НН × 12',r.local*12],['Цель '+pct(v.goal),v.market*10000*v.goal],['Для цели нужно',needed?num(needed)+' чел.':'Нет объёма'],['Нужно добавить',needed?num(Math.max(0,needed-r.n))+' чел.':'·']])
+$('local').innerHTML+='<div class="rail"><i style="width:'+Math.min(100,share/v.goal*100)+'%"></i></div><small>'+(share>100?'Объём выше размера рынка. Пересмотрите вводные.':pct(share/v.goal*100)+' от цели. База рынка расчётная.')+'</small>'
+panel('unit','Экономика одного человека',[['Разница за смену',v.spread],['После прямых доплат',v.spread-v.fee],['Вклад за месяц',unit],['Безубыточность¹',unit>0?num(Math.ceil(v.fixed/unit))+' чел.':v.fixed===0?'0 чел.':'Недостижима'],['Первый прибыльный месяц',first?'Месяц '+first.m:'За 24 мес. нет']])
+$('unit').innerHTML+='<p class="sub">¹ До процентов и налога при текущих расходах. Прибыль основателя зависит от его зарплаты и распределения прибыли.</p>'
+$('annual').innerHTML=tab('Год|Оборот|Опер. прибыль|После % и налога|Деньги на конец|Доля НН',[0,12].map(i=>[i?2:1,...year(i).map((x,j)=>j===4?pct(x):rub(x))]))
+$('table').innerHTML=tab('Мес.|Люди|Смены|Оборот|Опер. прибыль|Прибыль|Остаток|Доля НН',rows.map(t=>[t.m,t.n,num(t.q),num(t.sales),num(t.ebit),num(t.profit),num(t.cash),pct(t.part)]),idx)
+}
+function update(k){
+v.spread=Math.min(v.price,desiredSpread);$('rspread').max=Math.min(v.price,5000)
+for(let [id] of all){$('r'+id).value=v[id];if(id!==k)$('i'+id).value=id==='market'?+v[id].toFixed(3):v[id]}
+$('ispread').max=$('rspread').max=Math.min(v.price,5000)
+render()
+}
+function edited(){document.querySelectorAll('#presets button').forEach(x=>x.classList.remove('active'));$('status').textContent='Свой сценарий'}
+all.forEach(([k,t,d,min,max,step])=>{
+let i=$('i'+k),r=$('r'+k)
+r.oninput=()=>{v[k]=+r.value;if(k==='spread')desiredSpread=v[k];edited();update()}
+i.oninput=()=>{if(i.value==='')return;let a=Math.min(+i.max,Math.max(min,+i.value));v[k]=step<1?Math.round(a*1000)/1000:Math.round(a);if(k==='spread')desiredSpread=v[k];edited();update(k)}
+i.onchange=()=>update();i.onblur=()=>update()
+})
+function pick(i){$('month').selectedIndex=i;render()}
+$('chart').onclick=e=>{if(e.target.dataset.i!==undefined)pick(+e.target.dataset.i)}
+$('table').onclick=e=>{let tr=e.target.closest('tbody tr');if(tr)pick(tr.sectionRowIndex)}
+$('month').onchange=render;$('basis').onchange=()=>{edited();render()}
+for(let id in presets)$(id).onclick=()=>{wideStep=false;v={...base,...presets[id]};desiredSpread=v.spread;edited();$(id).classList.add('active');$('month').selectedIndex=$('basis').selectedIndex=0;$('status').textContent='';update()}
+$('reset').onclick=()=>$('start').click()
+for(let id of ['sales','fin'])$(id).onclick=()=>{mode=+(id==='sales');$('fin').classList.toggle('active',!mode);$('sales').classList.toggle('active',!!mode);render()}
+try{saved=JSON.parse(localStorage.getItem('us-fin-v1'));$('load').disabled=!saved}catch{}
+$('save').onclick=()=>{saved={v:{...v},tax:$('basis').selectedIndex,m:$('month').selectedIndex};$('load').disabled=false;try{localStorage.setItem('us-fin-v1',JSON.stringify(saved));$('status').textContent='Сохранено в браузере'}catch{$('status').textContent='Сохранено до закрытия страницы'}}
+$('load').onclick=()=>{if(saved){v={...saved.v};desiredSpread=v.spread;$('basis').selectedIndex=saved.tax;$('month').selectedIndex=saved.m;edited();update();$('status').textContent='Восстановлено'}}
+$('csv').onclick=()=>{let lines=[...all.map(([k,t])=>[t,v[k]]),['Налоговая база',$('basis').value],[],['Месяц','Люди','Смены','Оборот','Прямые затраты','Валовой доход','Опер. расходы','Опер. прибыль','Проценты','Налог','Прибыль','Деньги в начале','Поступления','Оплачено прямых','Тело займа','Деньги в конце','Минимум','Дебиторы','Кредиторы','Остаток долга','Заказы в НН','Доля НН %'],...rows.map(r=>Object.values(r).map(x=>+x.toFixed(5)))];let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+lines.map(l=>l.map(x=>typeof x==='number'?String(x).replace('.',','):x).join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='uber-stroy-24m.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+update()
+</script></html>

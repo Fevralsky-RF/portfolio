@@ -155,3 +155,6 @@ The 27-item list is a normalized working taxonomy built from project records and
 **Automation priority:** build one operational loop first — worker registry → confirmed availability → shift assignment → attendance/timecard → client acceptance → supplier payout/customer collection → contribution report. Keep worker personal data access-restricted and obtain the appropriate notice/consent and lawful basis. Use AI/Codex to build and test this loop; automation must not make unapproved staffing or payment commitments.
 
 **Scale gate:** expand only when actual attendance, accepted shifts, collected cash, worker settlement and positive contribution margin are visible in the ledger.
+
+## 2026-12-13 — Cash-first field operating focus
+Owner requested the simplest viable growth path. CEO recommendation: existing paid account first, second buyer via existing relationships second, established staffing partner third; employment fallback and new verticals deferred pending operating stability. Prioritise collections, lawful contracting, confirmed roster, delegation and contribution; treat expansion targets as unconfirmed. See [public session summary](../../Terra/50-Sessions/2026-12-13-2311-uber-stroy-ceo-focus.md). Detailed terms remain private.

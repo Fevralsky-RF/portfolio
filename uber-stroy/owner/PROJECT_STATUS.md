@@ -1,9 +1,12 @@
 # UBER STROY — PROJECT STATUS
 
-**As of:** 2026-12-03  
+**As of:** 2026-12-13  
 **Current ICP slice:** owner / general contractor  
 **Website status:** public landing exists; **not production-ready**.
-**Commercial status:** active Neimark operation reported for approximately two weeks with 3–5 additional workers alongside Maxim; expansion to up to 20 is under discussion, with exact headcount and execution terms to be clarified on 2026-12-04. Actual collections, full unit economics and repeatability require reconciliation.
+**Commercial status:** field MVP reported by owner; current priority is reconciled payments, operational stability, compliant staffing and measured expansion. Historical checkpoints below are retained, not current confirmed forecasts.
+
+## 2026-12-13 — Cash-first field operating focus
+Owner requested the simplest viable growth path. CEO recommendation: existing paid account first, second buyer via existing relationships second, established staffing partner third; employment fallback and new verticals deferred pending operating stability. Prioritise collections, lawful contracting, confirmed roster, delegation and contribution; treat expansion targets as unconfirmed. See [public session summary](../../Terra/50-Sessions/2026-12-13-2311-uber-stroy-ceo-focus.md). Detailed terms remain private.
 
 ## Confirmed state
 

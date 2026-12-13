@@ -10,7 +10,7 @@
 </style>
 <main><header><div class="brand"><svg width="37" height="37" viewBox="0 0 40 40"><path fill="#60a5fa" d="M2 5h8v21l10 6v8L2 30zM14 0h8v28l-8-5z"/><path fill="#34d399" d="M26 8l10-6v27L26 36z"/></svg>Uber Stroy</div><div class="tool"><button id="save">Сохранить сценарий</button><button id="load" disabled>Вернуть</button><button id="csv">Скачать CSV ↓</button><button id="reset">Сбросить</button></div></header>
 <h1>Финансовая модель</h1><div class="sub">Сценарные данные · Нижний Новгород · Строительные работы · 24 месяца · Все суммы в рублях без НДС</div>
-<div class="tabs" role="group" aria-label="Режим работы"><button id="model" class="active">Модель</button><button id="director">Финансовый директор</button></div><nav><div class="tool" id="presets"><button id="start" class="active">Старт · 2 человека</button><button id="growth">Рост · 70</button><button id="scale">Масштаб · 300</button></div><div class="tool"><span id="status" class="sub"></span><label for="month">Расчётный месяц</label><select id="month"></select></div></nav>
+<div class="tabs" role="group" aria-label="Режим работы"><button id="model" class="active">Модель</button><button id="director">Финансовый директор</button></div><nav><div class="tool" id="presets" title="Меняется только численность на старте"><button id="start" class="active">Старт · 2 человека</button><button id="growth">Рост · 70</button><button id="scale">Масштаб · 300</button></div><div class="tool"><span id="status" class="sub"></span><label for="month">Расчётный месяц</label><select id="month"></select></div></nav>
 <div id="mobile" style="display:none"></div><div id="panel"><aside id="inputs"></aside><div id="right">
 <div id="metrics" class="metrics"></div><div id="alert"></div>
 <article><div class="line"><h2>План на два года</h2><div class="tool"><button id="fin" class="mini active">Прибыль и деньги</button><button id="sales" class="mini">Оборот и расходы</button></div></div><div class="legend" id="legend"></div><div id="chart"></div><div class="line"><small>Нажмите на график, чтобы выбрать месяц</small><span class="tag" id="focus"></span></div></article>
@@ -22,8 +22,8 @@
 <p>Операционная прибыль равна числу смен, умноженному на разницу за вычетом прямых доплат, минус расходы на людей и постоянные расходы. Учитывайте начисления, компенсации, транспорт и стоимость труда основателя один раз. Условный налог берётся с оборота или с положительной месячной прибыли после процентов. По умолчанию ноль. Фактический налоговый режим, НДС, амортизация и льготы не моделируются.</p>
 <p>Месяц равен 30 дням. Отгрузки и прямые затраты распределены равномерно, оплата поступает и уходит через указанное число календарных дней. Операционные расходы, налог и кредит списываются в конце месяца. Стартовые остатки по расчётам с контрагентами нулевые. Начальный заём поступает один раз, основной долг гасится равными частями с первого месяца, проценты начисляются на остаток на начало месяца. Непокрытый дефицит не финансируется автоматически. Минимум рассчитан по итогам каждого дня. При дефиците дальнейший план условный.</p>
 <p>Доля месяца рассчитана по годовому темпу городских строительных заказов. В годовых итогах используется сумма заказов за 12 месяцев. База в ценах 2026 года постоянна, её можно изменить. Исходная оценка из исследования Uber Stroy использует прогноз 968 млрд ₽ × 1,7% области × 55% города × 236,208 / 905 для строительства. Это модель спроса на внешний персонал с субподрядом. Весь объём строительных работ города сюда не входит. <a href="https://datainsight.ru/sites/default/files/DI_employment_2025.pdf#page=47">Data Insight и Ventra Go!, с. 47–53</a> · <a href="https://www.gordumannov.ru/?id=188969#page=4">Городская дума</a>.</p>
-<p>Пресеты иллюстрируют разные стартовые масштабы. Сохранение заменяет одну локальную копию в браузере. CSV содержит настройки и расчёты в рублях. Расчёты выполняются без округления промежуточных результатов, показанные деньги округлены. Это сценарная оценка, точность исходных расходов требует сверки с табелями.</p></details>
-</div><div id="directorPanel" hidden><div class="objectives"><button class="mini" id="settings">Изменить параметры</button><label>Цель прибыли, ₽/мес. <input id="objective" type="number" min="0" step="10000" value="0"></label><label>Резерв денег, ₽ <input id="buffer" type="number" min="0" step="50000" value="0"></label></div><div id="advice"></div></div></div><footer>Uber Stroy　 /　 Демонстрационная модель · версия 1.2　 /　 Данные остаются в вашем браузере</footer></main>
+<p>Кнопки масштаба меняют только стартовую численность. Последние настройки автоматически восстанавливаются в этом браузере. «Сохранить сценарий» записывает отдельную копию для кнопки «Вернуть». «Сбросить» возвращает исходные параметры и сохраняет ручную копию. CSV содержит настройки и расчёты в рублях. Расчёты выполняются без округления промежуточных результатов, показанные деньги округлены. Это сценарная оценка, точность исходных расходов требует сверки с табелями.</p></details>
+</div><div id="directorPanel" hidden><div class="objectives"><button class="mini" id="settings">Изменить параметры</button><label>Цель прибыли, ₽/мес. <input id="objective" type="number" min="0" step="10000" value="0"></label><label>Резерв денег, ₽ <input id="buffer" type="number" min="0" step="50000" value="0"></label></div><div id="advice"></div></div></div><footer>Uber Stroy　 /　 Демонстрационная модель · версия 1.3　 /　 Данные остаются в вашем браузере</footer></main>
 <script>
 const $=id=>document.getElementById(id), num=(x,d=0)=>x.toLocaleString('ru-RU',{maximumFractionDigits:d}),rub=x=>num(Math.round(x)||0)+' ₽',pct=x=>num(x,3)+'%',short=x=>Math.abs(x)>=1e6?num(x/1e6,2)+' млн':Math.abs(x)>=1e4?num(x/1000,1)+' тыс.':num(x),tone=x=>x<-.001?'bad':'good',sum=(a,k)=>a.reduce((s,x)=>s+x[k],0)
 const fields=[
@@ -31,7 +31,7 @@ const fields=[
 ['Капитал и расчёты',['debt','Сумма займа, ₽',1000000,0,50000000,50000],['rate','Ставка, % в месяц',2,0,10,.1],['term','Срок займа, мес.',12,1,60,1],['own','Свои деньги, ₽',500000,0,50000000,10000],['lag','Отсрочка клиента, дн.',14,0,90,1],['pay','Выплаты через, дн.',0,0,90,1]],
 ['Расходы и налог',['over','На человека, ₽/мес.',5000,0,20000,100],['fixed','Фикс. расходы, ₽/мес.',300000,0,5000000,5000],['tax','Условная ставка, %',0,0,40,.1]],
 ['Городской рынок',['share','Стройки НН, % заказов',100,0,100,1],['market','Рынок в год, млн ₽',968000*.017*.55*236.208/905,100,15000,.001],['goal','Целевая доля, %',15,1,30,1]]]
-const all=fields.flatMap(x=>x.slice(1)),base=Object.fromEntries(all.map(x=>[x[0],x[2]])),presets={start:{},growth:{n:70,step:10,debt:3000000,own:1500000},scale:{n:300,step:0,debt:0,own:15000000}}
+const all=fields.flatMap(x=>x.slice(1)),base=Object.fromEntries(all.map(x=>[x[0],x[2]])),presets={start:2,growth:70,scale:300}
 let desiredSpread=base.spread,v={...base},rows=[],low=0,mode=0,saved=null
 $('inputs').innerHTML=fields.map(([title,...list],i)=>'<details '+(i<2?'open':'')+'><summary>'+title+'</summary>'+list.map(([k,t,d,min,max,step])=>'<div class="ctl"><div class="line"><label for="i'+k+'">'+t+'</label><input id="i'+k+'" type="number" min="'+min+'" max="'+max+'" step="any"></div><input aria-label="'+t+'" id="r'+k+'" type="range" min="'+min+'" max="'+max+'" step="'+step+'"></div>').join('')+(i===2?'<label>Налоговая база <select id="basis"><option>Прибыль</option><option>Оборот</option></select></label>':'')+(i===0?'<div class="tag" id="payout"></div>':'')+'</details>').join('')
 $('month').innerHTML=Array.from({length:24},(_,i)=>'<option>Месяц '+(i+1)+'</option>').join('')
@@ -58,8 +58,8 @@ function refreshPace(){
  document.querySelectorAll('[data-inc]').forEach(btn=>{const on=Number(btn.dataset.inc)===v.step;btn.classList.toggle('active',on);btn.setAttribute('aria-pressed',String(on))})
  $('headcounts').textContent='12-й месяц · '+num(rows[11].n)+' чел.　24-й · '+num(rows[23].n)+' чел.'
 }
-$('interval').onclick=()=>{wideStep=$('rstep').max==='20';if(!wideStep&&(v.step<0||v.step>20)){v.step=Math.max(0,Math.min(20,v.step));edited()}update()}
-document.querySelectorAll('[data-inc]').forEach(btn=>btn.onclick=()=>{wideStep=false;v.step=Number(btn.dataset.inc);edited();update()})
+$('interval').onclick=()=>{wideStep=$('rstep').max==='20';if(!wideStep&&(v.step<0||v.step>20)){v.step=Math.max(0,Math.min(20,v.step))}update()}
+document.querySelectorAll('[data-inc]').forEach(btn=>btn.onclick=()=>{wideStep=false;v.step=Number(btn.dataset.inc);update()})
 function simulate(v){
 const rows=[];let balance=v.own+v.debt,A=[],B=[],ar=0,ap=0,low=balance
 for(let m=0;m<24;m++){
@@ -84,7 +84,10 @@ a.forEach((v,i)=>h+='<rect class="hit" data-i="'+i+'" x="'+(x(i)-15)+'" y="0" wi
 $('chart').innerHTML=h+'</svg>';$('legend').innerHTML=mode?'<span class="good">▮ Оборот</span><span class="blue">━ Прямые и операционные расходы</span>':'<span class="good">▮ Прибыль после процентов и налога</span><span class="bad">▮ Убыток</span><span class="blue">━ Деньги на конец месяца</span>'
 }
 function render(){
-calc();refreshPace();let idx=$('month').selectedIndex,r=rows[idx],neg=rows.find(x=>x.min<-.005),first=rows.find(x=>x.profit>.005),unit=v.days*(v.spread-v.fee)-v.over,share=r.part,needed=v.days*v.price*v.share>0?Math.ceil(v.market*1e6*v.goal/(12*v.days*v.price*v.share)):null
+calc();refreshPace()
+for(const id in presets)$(id).classList.toggle('active',v.n===presets[id])
+remember()
+let idx=$('month').selectedIndex,r=rows[idx],neg=rows.find(x=>x.min<-.005),first=rows.find(x=>x.profit>.005),unit=v.days*(v.spread-v.fee)-v.over,share=r.part,needed=v.days*v.price*v.share>0?Math.ceil(v.market*1e6*v.goal/(12*v.days*v.price*v.share)):null
 $('metrics').innerHTML=[['Оборот',short(r.sales)+' ₽','blue',num(r.q)+' смен'],['Прибыль',short(r.profit)+' ₽',tone(r.profit),r.sales?'Рентабельность '+pct(r.profit/r.sales*100):'Нет выручки'],['Остаток денег',short(r.cash)+' ₽',tone(r.cash),'После платежей'],['Доля рынка НН',pct(share),'blue','По темпу месяца']].map(([n,x,c,note])=>'<article><small>'+n+'</small><div class="val '+c+'">'+x+'</div><small>'+note+'</small></article>').join('')
 $('alert').className=neg?'warn':'good';$('alert').innerHTML=neg?'<b>Не хватает '+rub(-low)+'</b> на горизонте двух лет. Первый дефицит в месяце '+neg.m+', максимум в месяце '+rows.find(x=>x.min===low).m+'.':'Денег хватает на 24 месяца. Минимальный остаток '+rub(low)+'.'
 $('payout').textContent='Поставщику за смену  '+rub(v.price-v.spread)+(desiredSpread>v.price?' · маржа ограничена ценой':'')
@@ -107,23 +110,59 @@ for(let [id] of all){$('r'+id).value=v[id];if(id!==k)$('i'+id).value=id==='marke
 $('ispread').max=$('rspread').max=Math.min(v.price,5000)
 render()
 }
-function edited(){document.querySelectorAll('#presets button').forEach(x=>x.classList.remove('active'));$('status').textContent='Свой сценарий'}
 all.forEach(([k,t,d,min,max,step])=>{
 let i=$('i'+k),r=$('r'+k)
-r.oninput=()=>{v[k]=+r.value;if(k==='spread')desiredSpread=v[k];edited();update()}
-i.oninput=()=>{if(i.value==='')return;let a=Math.min(+i.max,Math.max(min,+i.value));v[k]=step<1?Math.round(a*1000)/1000:Math.round(a);if(k==='spread')desiredSpread=v[k];edited();update(k)}
+r.oninput=()=>{v[k]=+r.value;if(k==='spread')desiredSpread=v[k];update()}
+i.oninput=()=>{if(i.value==='')return;let a=Math.min(+i.max,Math.max(min,+i.value));v[k]=step<1?Math.round(a*1000)/1000:Math.round(a);if(k==='spread')desiredSpread=v[k];update(k)}
 i.onchange=()=>update();i.onblur=()=>update()
 })
 function pick(i){$('month').selectedIndex=i;render()}
 $('chart').onclick=e=>{if(e.target.dataset.i!==undefined)pick(+e.target.dataset.i)}
 $('table').onclick=e=>{let tr=e.target.closest('tbody tr');if(tr)pick(tr.sectionRowIndex)}
-$('month').onchange=render;$('basis').onchange=()=>{edited();render()}
-for(let id in presets)$(id).onclick=()=>{wideStep=false;v={...base,...presets[id]};desiredSpread=v.spread;edited();$(id).classList.add('active');$('month').selectedIndex=$('basis').selectedIndex=0;$('status').textContent='';update()}
-$('reset').onclick=()=>{$('objective').value=$('buffer').value=0;$('start').click()}
+$('month').onchange=render;$('basis').onchange=()=>{render()}
+const autoKey='us-fin-autosave-v1', manualKey='us-fin-v1'
+let ready=false
+function snapshot(){
+ return {v:{...v},target:$('objective').value,reserve:$('buffer').value,tax:$('basis').selectedIndex,m:$('month').selectedIndex,desiredSpread,wideStep,mode}
+}
+function readLocal(key){
+ try{
+  const x=JSON.parse(localStorage.getItem(key))
+  if(!x?.v||!all.every(([k,,d,min,max])=>Number.isFinite(x.v[k])&&x.v[k]>=min&&x.v[k]<=max))return null
+  return x
+ }catch{return null}
+}
+function remember(){
+ if(!ready)return
+ try{
+  localStorage.setItem(autoKey,JSON.stringify(snapshot()))
+  $('status').textContent='Автосохранение включено'
+ }catch{$('status').textContent='Браузер заблокировал сохранение'}
+}
+function restore(x){
+ v={...base,...x.v}
+ desiredSpread=Number.isFinite(x.desiredSpread)?x.desiredSpread:v.spread
+ wideStep=!!x.wideStep
+ $('objective').value=x.target||0
+ $('buffer').value=x.reserve||0
+ $('basis').selectedIndex=x.tax===1?1:0
+ $('month').selectedIndex=Number.isInteger(x.m)&&x.m>=0&&x.m<24?x.m:0
+ mode=x.mode===1?1:0
+ $('fin').classList.toggle('active',!mode)
+ $('sales').classList.toggle('active',!!mode)
+ update()
+}
+for(const id in presets)$(id).onclick=()=>{v.n=presets[id];update()}
+$('reset').onclick=()=>restore({v:base})
 for(let id of ['sales','fin'])$(id).onclick=()=>{mode=+(id==='sales');$('fin').classList.toggle('active',!mode);$('sales').classList.toggle('active',!!mode);render()}
-try{saved=JSON.parse(localStorage.getItem('us-fin-v1'));$('load').disabled=!saved}catch{}
-$('save').onclick=()=>{saved={v:{...v},target:$('objective').value,reserve:$('buffer').value,tax:$('basis').selectedIndex,m:$('month').selectedIndex};$('load').disabled=false;try{localStorage.setItem('us-fin-v1',JSON.stringify(saved));$('status').textContent='Сохранено в браузере'}catch{$('status').textContent='Сохранено до закрытия страницы'}}
-$('load').onclick=()=>{if(saved){v={...saved.v};$('objective').value=saved.target||0;$('buffer').value=saved.reserve||0;desiredSpread=v.spread;$('basis').selectedIndex=saved.tax;$('month').selectedIndex=saved.m;edited();update();$('status').textContent='Восстановлено'}}
+saved=readLocal(manualKey)
+$('load').disabled=!saved
+$('save').onclick=()=>{
+ saved=snapshot();$('load').disabled=false
+ try{localStorage.setItem(manualKey,JSON.stringify(saved));$('status').textContent='Сценарий сохранён отдельно'}
+ catch{$('status').textContent='Копия доступна до закрытия страницы'}
+}
+$('load').onclick=()=>{if(saved)restore(saved)}
 $('csv').onclick=()=>{let lines=[['Цель прибыли в месяц',Number($('objective').value)],['Резерв',Number($('buffer').value)],...all.map(([k,t])=>[t,v[k]]),['Налоговая база',$('basis').value],[],['Месяц','Люди','Смены','Оборот','Прямые затраты','Валовой доход','Опер. расходы','Опер. прибыль','Проценты','Налог','Прибыль','Деньги в начале','Поступления','Оплачено прямых','Тело займа','Деньги в конце','Минимум','Дебиторы','Кредиторы','Остаток долга','Заказы в НН','Доля НН %'],...rows.map(r=>Object.values(r).map(x=>+x.toFixed(5)))];let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+lines.map(l=>l.map(x=>typeof x==='number'?String(x).replace('.',','):x).join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='uber-stroy-24m.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
 // Проверяем сценарии на том же дневном движении денег, что и в основной модели.
 const cashOK=x=>x>=-0.0001
@@ -205,7 +244,7 @@ function advise(){
  $('crew').insertAdjacentHTML('beforeend','<small>¹ За смену на все 24 месяца при той же цене. Предел проверки '+rub(Math.min(5000,v.price))+'.</small>')
  panel('credit','Финансирование · 24 месяца',[['Заданный заём',v.debt],['Минимум денег',low],['Минимум без займа',debt.free],['Проценты по плану',sum(rows,'interest')],['Нужный заём',fmt(debt.amount)]])
  $('credit').insertAdjacentHTML('beforeend','<small>Если необходимый заём больше нуля, проверьте прибыль с новыми процентами.</small>')
- $('advice').querySelectorAll('tbody tr').forEach((tr,i)=>tr.onclick=()=>{v.lag=z.variants[i].lag;edited();update()})
+ $('advice').querySelectorAll('tbody tr').forEach((tr,i)=>tr.onclick=()=>{v.lag=z.variants[i].lag;update()})
 }
 function showPage(){
  const on=location.hash==='#cfo'
@@ -220,8 +259,11 @@ $('director').onclick=()=>{history.replaceState(null,'','#cfo');showPage();if(in
 $('model').onclick=()=>{history.replaceState(null,'','#model');showPage()}
 $('settings').onclick=()=>$('inputs').scrollIntoView()
 window.addEventListener('hashchange',showPage)
-$('objective').oninput=$('buffer').oninput=advise
+$('objective').oninput=$('buffer').oninput=()=>{remember();advise()}
 
-update()
+const previous=readLocal(autoKey)||saved
+if(previous)restore(previous);else update()
+ready=true
+$('status').textContent=previous?'Настройки восстановлены':''
 showPage()
 </script></html>

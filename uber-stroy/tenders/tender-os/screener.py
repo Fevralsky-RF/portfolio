@@ -29,7 +29,7 @@ def screen(tender, rules=None):
     reasons = []
     if not rules["min_price_rub"] <= price <= rules["max_price_rub"]:
         reasons.append("price_outside_target")
-    if not any(r in region for r in rules["regions"]):
+    if rules["regions"] and not any(r in region for r in rules["regions"]):
         reasons.append("region_outside_target")
     if any(w in title for w in rules["exclude"]):
         reasons.append("excluded_keyword")

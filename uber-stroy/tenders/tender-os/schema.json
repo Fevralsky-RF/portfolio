@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Uber Stroy Tender Underwriting Scenario",
+  "type": "object",
+  "required": [
+    "revenue_ex_vat",
+    "cost_items"
+  ],
+  "properties": {
+    "tender_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "document_version": {
+      "type": "string"
+    },
+    "verification_status": {
+      "enum": [
+        "verified",
+        "partially_verified",
+        "scenario"
+      ]
+    },
+    "revenue_ex_vat": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "cost_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "amount_ex_vat"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "amount_ex_vat": {
+            "type": "number",
+            "minimum": 0
+          },
+          "source_file": {
+            "type": "string"
+          },
+          "source_sheet": {
+            "type": "string"
+          },
+          "source_cell": {
+            "type": "string"
+          },
+          "verification_status": {
+            "enum": [
+              "verified",
+              "quote",
+              "estimate"
+            ]
+          }
+        }
+      }
+    },
+    "overhead_ex_vat": {
+      "type": "number",
+      "minimum": 0
+    },
+    "equipment_ex_vat": {
+      "type": "number",
+      "minimum": 0
+    },
+    "extra_costs_ex_vat": {
+      "type": "number",
+      "minimum": 0
+    },
+    "commission_percent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "bid_discount_percent": {
+      "type": "number",
+      "minimum": 0,
+      "exclusiveMaximum": 100
+    },
+    "direct_saving_percent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "overhead_saving_percent": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "cash_cycle_days": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "peak_working_capital": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    }
+  },
+  "additionalProperties": false
+}

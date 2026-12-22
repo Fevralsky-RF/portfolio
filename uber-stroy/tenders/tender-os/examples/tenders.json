@@ -1,0 +1,29 @@
+[
+  {
+    "id": "DEMO-ROOF-001",
+    "source": "demo",
+    "title": "Ремонт кровли, герметизация швов",
+    "region": "Нижегородская область",
+    "price_rub": 239484,
+    "deadline": "2027-01-20",
+    "source_url": "https://zakupki.gov.ru/"
+  },
+  {
+    "id": "DEMO-RZD-002",
+    "source": "demo",
+    "title": "Ремонт здания и устройство фундамента",
+    "region": "Нижний Новгород",
+    "price_rub": 4405126,
+    "deadline": null,
+    "source_url": "https://zakupki.gov.ru/"
+  },
+  {
+    "id": "DEMO-OTHER-003",
+    "source": "demo",
+    "title": "Поставка мебели",
+    "region": "Москва",
+    "price_rub": 400000,
+    "deadline": "2027-02-01",
+    "source_url": "https://zakupki.gov.ru/"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "name": "РЖД-Медицина (сценарий, не факт)",
+  "revenue_ex_vat": 4405126,
+  "cost_items": [
+    {
+      "name": "Прямые затраты",
+      "amount_ex_vat": 3246932
+    }
+  ],
+  "equipment_ex_vat": 59017,
+  "overhead_ex_vat": 713506,
+  "direct_saving_percent": 10,
+  "overhead_saving_percent": 30,
+  "commission_percent": 5,
+  "extra_costs_ex_vat": 100000,
+  "cash_cycle_days": 60,
+  "peak_working_capital": 2000000
+}

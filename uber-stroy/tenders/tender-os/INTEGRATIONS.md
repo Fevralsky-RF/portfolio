@@ -1,7 +1,10 @@
 # Интеграции и границы автономности
 
 ## MVP data flow
-Provider (licensed official API / manual export) → normalized tender JSON → screener.py → document parser → finance.py → manual committee → CRM.
+44-FZ provider ONLY (licensed official API / manual export) → normalized tender JSON → screener.py → document parser → finance.py → manual committee → CRM.
+
+## Mandatory scope: 44-ФЗ ONLY
+All records with law != 44-ФЗ must be excluded before screening and KPI counting. Unknown law -> REVIEW, not counted. 223-ФЗ, commercial tenders and 615-ПП excluded. Daily KPI: 100 NEW unique relevant 44-ФЗ tenders; deduplicate by procurement registration number across providers; track date of first discovery. Do not silently relax filters to reach 100.
 
 ## Provider evaluation (not yet verified or connected)
 - ГосПлан: https://wiki.gosplan.info/Home

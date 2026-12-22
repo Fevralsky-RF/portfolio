@@ -1,0 +1,28 @@
+name: Tender OS tests
+on:
+  push:
+    paths:
+      - 'uber-stroy/tenders/tender-os/**'
+      - '.github/workflows/tender-os-tests.yml'
+  pull_request:
+    paths:
+      - 'uber-stroy/tenders/tender-os/**'
+      - '.github/workflows/tender-os-tests.yml'
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run deterministic finance and screening tests
+        working-directory: uber-stroy/tenders/tender-os
+        run: python -m unittest discover -s tests -v
+      - name: Smoke test examples
+        working-directory: uber-stroy/tenders/tender-os
+        run: |
+          python finance.py examples/roofing.json
+          python finance.py examples/rzd.json
+          python screener.py examples/tenders.json

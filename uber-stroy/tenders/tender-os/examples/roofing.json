@@ -1,0 +1,18 @@
+{
+  "name": "Кровли (сценарий, не факт)",
+  "revenue_ex_vat": 239484,
+  "cost_items": [
+    {
+      "name": "Оплата исполнителей",
+      "amount_ex_vat": 95240
+    },
+    {
+      "name": "Материалы и логистика",
+      "amount_ex_vat": 49004
+    }
+  ],
+  "commission_percent": 5,
+  "extra_costs_ex_vat": 15000,
+  "cash_cycle_days": 20,
+  "peak_working_capital": 171218
+}
